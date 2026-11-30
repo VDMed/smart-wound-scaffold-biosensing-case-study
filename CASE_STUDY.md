@@ -1,6 +1,6 @@
 # Critical Analysis of Smart Electrospun Scaffolds for Chronic Wound Healing and Real-Time Biosensing
 
-*Full text of my MSc Biomedical Engineering case study, reproduced exactly as written. A shorter summary with diagrams is in the [README](README.md).*
+*Full text of my MSc Biomedical Engineering case study. This version corrects one results sentence and two citations from the original. A shorter summary with diagrams is in the [README](README.md).*
 
 ## Section 1: Engineering Problem
 
@@ -19,7 +19,7 @@ The authors chose Rct due to the domination of the low-frequency impedance behav
 
 ## Section 3: Results Interpretation
 
-The most notable engineering result was the proof that a surface confined conductive architecture could maintain functionality of the scaffold while providing stable monitoring of the impedance. The MXene-coated scaffold shows a 15-fold higher value of Rct compared to the uncoated scaffold of approximately 370–800 Ω, which increased to more than 5000 Ω during operation (Cohen-Gerassi et al., 2025). The large dynamic range exhibited good sensitivity to changes at the interface.
+The most notable engineering result was the proof that a surface confined conductive architecture could maintain functionality of the scaffold while providing stable monitoring of the impedance. With cells present, the Rct of the MXene-coated scaffold increased from approximately 370–800 Ω to more than 5000 Ω during operation, while the scaffold-only control changed only slightly (Cohen-Gerassi et al., 2025). The large dynamic range exhibited good sensitivity to changes at the interface.
 
 Both experimental results and the electrochemical sensing literature suggested that the capacitance-based parameters should not be the primary focus. Temporal variability was observed in Cdl while the correlation of Rct with interface occupation was more stable and better. Such capacitance instability behaviour has been observed in the past in impedance biosensors due to frequency dependent noise and uneven interfaces (Lisdat and Schäfer, 2008). Scaffold only controls had very small changes in impedance, especially at low frequencies, while scaffold electrodes had significant changes in impedance, particularly at the low frequencies (Cohen-Gerassi et al., 2025). This means that the predominant electrical response was from the interfacial obstruction of ionic transport pathways instead of the bulk conductivity drift.
 
@@ -32,7 +32,7 @@ The sigmoidal response indicates that the sensor is saturated in the transport-l
 
 ### Limitation 1: MXene Electrochemical Instability
 
-The first limitation is the electrochemical instability for MXene. One of the drawbacks is the long-term electrochemical instability of Ti3C2Tx MXene in the presence of water and oxygen. The results in the past revealed that MXene gradually oxidizes at physiological temperatures and its conductivity decreases over time, adding in structural defects (Soomro et al., 2023; Haque and Rashid, 2024). The drift in the oxidation state of the interface may affect the reliability of calibration for impedance sensing. Even with no obstructions in the way, the scaffold-only controls did demonstrate a gradual drift in impedance, as shown in Figure 2 (Cohen‐Gerassi et al., 2025).
+The first limitation is the electrochemical instability for MXene. One of the drawbacks is the long-term electrochemical instability of Ti3C2Tx MXene in the presence of water and oxygen. The results in the past revealed that MXene gradually oxidizes at physiological temperatures and its conductivity decreases over time, adding in structural defects (Soomro et al., 2023; Protyai and Rashid, 2024). The drift in the oxidation state of the interface may affect the reliability of calibration for impedance sensing. Even with no obstructions in the way, the scaffold-only controls did demonstrate a gradual drift in impedance, as shown in Figure 2 (Cohen‐Gerassi et al., 2025).
 
 ### Limitation 2: Simplified Electrochemical Environment
 
@@ -48,7 +48,7 @@ Sensitivity of the sensor was the main consideration in the scaffold design. Sur
 
 ## Section 5: Innovation and Follow-Up
 
-One extension of the logic of the engineering design is to imagine a microelectrode array with multiple sensing interfaces that could be integrated into the surface of the scaffold. Distributed electrodes could produce spatial impedance maps throughout the scaffold rather than having to produce one global Rct value. Haque and Rashid (2024), Mostafalu et al. (2018), and Varshney and Li (2009) showed that polymer encapsulation is effective in decreasing the oxidation process of MXenes while maintaining its conductivity. This modification would directly address the conductivity drift issue and keep the scaffold flexible and sensing without compromising any of the performance aspects.
+One extension of the logic of the engineering design is to imagine a microelectrode array with multiple sensing interfaces that could be integrated into the surface of the scaffold. Distributed electrodes could produce spatial impedance maps throughout the scaffold rather than having to produce one global Rct value. Protyai and Rashid (2024) reported that polymer encapsulation can help decrease the oxidation of MXenes while maintaining their conductivity. This modification would directly address the conductivity drift issue and keep the scaffold flexible and sensing without compromising any of the performance aspects.
 
 ## Reference List
 
@@ -64,7 +64,7 @@ One extension of the logic of the engineering design is to imagine a microelectr
 
 - Grieshaber, D., MacKenzie, R., Vörös, J. and Reimhult, E. (2008). Electrochemical Biosensors - Sensor Principles and Architectures. Sensors, 8(3), pp.1400–1458. doi:https://doi.org/10.3390/s80314000.
 
-- Haque, I. and Rashid, A.B. (2024). A comprehensive overview of recent progress in MXene-based polymer composites: their fabrication processes, advanced applications, and prospects. Heliyon, 10(17), pp.e37030–e37030. doi:https://doi.org/10.1016/j.heliyon.2024.e37030.
+- Protyai, M.I.H. and Rashid, A.B. (2024). A comprehensive overview of recent progress in MXene-based polymer composites: their fabrication processes, advanced applications, and prospects. Heliyon, 10(17), pp.e37030–e37030. doi:https://doi.org/10.1016/j.heliyon.2024.e37030.
 
 - Lisdat, F. and Schäfer, D. (2008). The use of electrochemical impedance spectroscopy for biosensing. Analytical and Bioanalytical Chemistry, 391(5), pp.1555–1567. doi:https://doi.org/10.1007/s00216-008-1970-7.
 
