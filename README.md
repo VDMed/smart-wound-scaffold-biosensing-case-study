@@ -6,7 +6,6 @@
 ![Field](https://img.shields.io/badge/Field-Biomaterials%20%7C%20Bioelectronics-0a7ea4)
 ![Level](https://img.shields.io/badge/Level-MSc%20Biomedical%20Engineering-2e7d32)
 
-> 📄 This is a **literature-based case study** written during my MSc in Biomedical Engineering (Biomaterials stream). It critically evaluates a published study by Cohen-Gerassi et al. (2025). All experimental work and data belong to the original authors; the analysis, evaluation and proposed improvements are my own.
 
 ---
 
