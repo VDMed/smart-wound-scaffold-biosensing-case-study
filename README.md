@@ -25,7 +25,7 @@ Biomaterials and scaffold design · electrospinning · bioelectronics · electro
 
 ---
 
-## 1. The engineering problem
+## 1. The Engineering problem
 
 Chronic wounds need two things at once: a material that **supports tissue repair**, and a way to **monitor healing without disturbing it**.
 
