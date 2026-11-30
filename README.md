@@ -2,11 +2,6 @@
 
 **A critical engineering analysis of a bioelectronic wound scaffold that both supports tissue repair and monitors healing in real time through electrical impedance.**
 
-![Type](https://img.shields.io/badge/Type-Case%20Study-6f42c1)
-![Field](https://img.shields.io/badge/Field-Biomaterials%20%7C%20Bioelectronics-0a7ea4)
-![Level](https://img.shields.io/badge/Level-MSc%20Biomedical%20Engineering-2e7d32)
-
-
 ---
 
 📖 **[Read the full case study →](CASE_STUDY.md)**
