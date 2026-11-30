@@ -159,5 +159,3 @@ smart-wound-scaffold-biosensing-case-study/
 ## Author
 
 **Vishnu D A** ([@VDMed](https://github.com/VDMed))
-
-See also: [Brain tumour classification from MRI using hybrid radiomics](https://github.com/VCircuitX/hybrid-radiomics-brain-tumor-classification)
