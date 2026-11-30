@@ -9,6 +9,10 @@
 
 ---
 
+📖 **[Read the full case study →](CASE_STUDY.md)**
+
+---
+
 ## At a glance
 
 | | |
@@ -126,6 +130,7 @@ Turning this lab prototype into a real wound-care product would need more than g
 ```
 smart-wound-scaffold-biosensing-case-study/
 ├── README.md                     ← this summary
+├── CASE_STUDY.md                 ← full case study text
 ├── LICENSE                       ← CC BY 4.0 for my written analysis
 └── figures/
     ├── device_concept.svg        ← how the device works (original schematic)
