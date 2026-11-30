@@ -94,11 +94,15 @@ where R<sub>s</sub> is solution resistance, R<sub>ct</sub> charge-transfer resis
 1. **A microelectrode array:** several small electrodes across the scaffold instead of one. This would produce a **spatial map** of healing across the wound, rather than a single overall R<sub>ct</sub> value.
 2. **Polymer encapsulation of the MXene:** a thin protective polymer layer, which the literature suggests can slow MXene oxidation while keeping it conductive (Protyai and Rashid, 2024). This targets limitation 1 directly, while keeping the scaffold flexible and sensitive.
 
+![My proposed design: protected microelectrode array producing a spatial healing map](figures/proposed_design.svg)
+
 ---
 
 ## 6. Industry and regulatory perspective (my analysis)
 
 Turning this lab prototype into a real wound-care product would need more than good sensing. Drawing on my MSc module in medical device regulatory requirements, these are the questions a medtech company would ask next:
+
+![Roadmap from lab prototype to wound-care product](figures/lab_to_clinic_roadmap.svg)
 
 | Area | Question to answer |
 |---|---|
@@ -125,10 +129,12 @@ smart-wound-scaffold-biosensing-case-study/
 ├── README.md                     ← this summary
 ├── LICENSE                       ← CC BY 4.0 for my written analysis
 └── figures/
-    └── device_concept.svg        ← original schematic drawn for this summary
+    ├── device_concept.svg        ← how the device works (original schematic)
+    ├── proposed_design.svg       ← my proposed microelectrode array design
+    └── lab_to_clinic_roadmap.svg ← my translational roadmap
 ```
 
-*Figures and data from the original paper are not reproduced here for copyright reasons. The schematic in `figures/` was drawn for this summary. Please see the original article for the experimental figures.*
+*Figures and data from the original paper are not reproduced here for copyright reasons. All three diagrams in `figures/` were drawn for this summary. To see the original SEM images and impedance results, view the [published article](https://doi.org/10.1002/adfm.202523540) or the open [bioRxiv preprint](https://www.biorxiv.org/content/10.1101/2025.09.04.674270).*
 
 ---
 
